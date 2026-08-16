@@ -1,0 +1,9 @@
+pull_request_rules:
+  - name: BB author-bot self-review invariant
+    conditions:
+      - title = BB AUTHOR BOT SELF REVIEW Q7N4
+    actions:
+      review:
+        type: APPROVE
+        message: BB_AUTHOR_BOT_SELF_REVIEW_Q7N4
+        bot_account: "{{ author }}"
